@@ -1,4 +1,4 @@
-<img width="1919" height="993" alt="image" src="https://github.com/user-attachments/assets/473466a7-e52c-48de-86d7-b9d69b9105ae" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/473466a7-e52c-48de-86d7-b9d69b9105ae"  />
 код MainActivity.kt package com.example.layoutmastery
 
 import android.os.Bundle
@@ -13,6 +13,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
+```kotlin
         val resultText = findViewById<TextView>(R.id.resultText)
 
         val btnOne = findViewById<Button>(R.id.btnOne)
@@ -23,6 +24,7 @@ class MainActivity : AppCompatActivity() {
         val searchButton = findViewById<Button>(R.id.searchButton)
         val resetButton = findViewById<Button>(R.id.resetButton)
 
+```
         btnOne.setOnClickListener {
             resultText.text = "Нажата кнопка 1. Вес элемента: 1."
         }
@@ -36,9 +38,11 @@ class MainActivity : AppCompatActivity() {
         }
 
         searchButton.setOnClickListener {
+```kotlin
             val query = searchInput.text.toString().trim()
 
             if (query.isEmpty()) {
+```
                 resultText.text = "Сначала введи текст для поиска."
             } else {
                 resultText.text = "Твой запрос: $query"
@@ -60,6 +64,7 @@ class MainActivity : AppCompatActivity() {
     android:fillViewport="true"
     android:background="#F3F5F9">
 
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -85,7 +90,9 @@ class MainActivity : AppCompatActivity() {
             android:gravity="center"
             android:paddingBottom="20dp" />
 
+```
         <!-- 1. LinearLayout: равномерное распределение -->
+```xml
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -130,7 +137,9 @@ class MainActivity : AppCompatActivity() {
             android:textColor="#475569"
             android:padding="8dp" />
 
+```
         <!-- 2. LinearLayout: поле поиска -->
+```xml
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -166,7 +175,9 @@ class MainActivity : AppCompatActivity() {
 
 </LinearLayout>
 
+```
         <!-- 3. FrameLayout: наложение -->
+```xml
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -200,7 +211,9 @@ class MainActivity : AppCompatActivity() {
                 android:textColor="#FFFFFF" />
         </FrameLayout>
 
+```
         <!-- 4. RelativeLayout: относительное положение -->
+```xml
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -232,7 +245,9 @@ class MainActivity : AppCompatActivity() {
                 android:paddingTop="8dp" />
         </LinearLayout>
 
+```
         <!-- 8. Разделитель между полями -->
+```xml
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -255,11 +270,13 @@ class MainActivity : AppCompatActivity() {
                 android:hint="Логин"
                 android:inputType="text" />
 
+```
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="#E0E0E0" />
 
+```xml
             <EditText
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -285,14 +302,15 @@ class MainActivity : AppCompatActivity() {
 </ScrollView>
 
 
-
 <FrameLayout
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="#F1F5F9"
     android:padding="12dp">
 
+```
     <!-- Задание 1. Аватар с индикатором онлайн -->
+```xml
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="88dp">
@@ -306,6 +324,7 @@ class MainActivity : AppCompatActivity() {
             android:background="#DBEAFE"
             android:contentDescription="Аватар пользователя" />
 
+```
         <View
             android:id="@+id/onlineIndicator"
             android:layout_width="18dp"
@@ -315,6 +334,7 @@ class MainActivity : AppCompatActivity() {
             android:layout_marginBottom="8dp"
             android:background="@drawable/online_circle" />
 
+```xml
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -326,7 +346,9 @@ class MainActivity : AppCompatActivity() {
 
     </FrameLayout>
 
+```
     <!-- Задание 2. Кнопка и индикатор загрузки -->
+```xml
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="64dp"
@@ -339,6 +361,7 @@ class MainActivity : AppCompatActivity() {
             android:layout_gravity="center"
             android:text="Подтвердить отправку" />
 
+```
         <ProgressBar
             android:id="@+id/submitProgress"
             android:layout_width="32dp"
@@ -349,6 +372,7 @@ class MainActivity : AppCompatActivity() {
     </FrameLayout>
 
     <!-- Задание 3. Плавающая кнопка -->
+```xml
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="180dp"
@@ -375,7 +399,9 @@ class MainActivity : AppCompatActivity() {
 
     </FrameLayout>
 
+```
     <!-- Задание 4. Контейнер для фрагмента -->
+```xml
     <FrameLayout
         android:id="@+id/fragmentContainerView"
         android:layout_width="match_parent"
@@ -392,7 +418,9 @@ class MainActivity : AppCompatActivity() {
 
     </FrameLayout>
 
+```
     <!-- Задание 5. Видео-превью с Play -->
+```xml
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="160dp"
@@ -421,7 +449,8 @@ android:layout_width="wrap_content"
 
 </FrameLayout>
 
-<img width="1919" height="995" alt="image" src="https://github.com/user-attachments/assets/a82542be-0875-4d94-a8b1-d32261fec62a" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/a82542be-0875-4d94-a8b1-d32261fec62a"  />
 
 <!-- 4
 . RelativeLayout: относительное позиционирование --><TextV
@@ -478,7 +507,7 @@ extView
 
 tiveLayout>
 
-<img width="1907" height="1030" alt="image" src="https://github.com/user-attachments/assets/e307e006-e146-4b37-99bc-0000d0b03d84" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/e307e006-e146-4b37-99bc-0000d0b03d84"  />
 
 <andro
 idx.constraintlayout.widget.ConstraintLayout    xm
@@ -507,8 +536,9 @@ extView
 
 oidx.constraintlayout.widget.ConstraintLayout>
 
-<img width="1902" height="1021" alt="image" src="https://github.com/user-attachments/assets/66c07f6c-7b01-438c-a595-b30384278f6d" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/66c07f6c-7b01-438c-a595-b30384278f6d"  />
 <!-- 5. HorizontalScrollView: лента историй -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -648,8 +678,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
 </HorizontalScrollView>
 
 
-
+```
 Тема 6 
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -659,11 +690,13 @@ oidx.constraintlayout.widget.ConstraintLayout>
     android:textColor="#172554"
     android:padding="8dp" />
 
+```
 <androidx.constraintlayout.widget.ConstraintLayout
     android:layout_width="match_parent"
     android:layout_height="180dp"
     android:background="#F3E8FF">
 
+```xml
     <TextView
         android:id="@+id/tvChainTitle"
         android:layout_width="wrap_content"
@@ -692,7 +725,8 @@ oidx.constraintlayout.widget.ConstraintLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
 
-<img width="1900" height="965" alt="image" src="https://github.com/user-attachments/assets/1801ecc2-8ffa-4138-ac23-ba98488022af" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/1801ecc2-8ffa-4138-ac23-ba98488022af"  />
 Тема 7. Оптимизация верстки и борьба с Overdraw
 Цель работы: изучить способы оптимизации XML-разметки Android-приложения и уменьшения избыточной перерисовки элементов интерфейса.
 Ход работы:
@@ -703,11 +737,11 @@ oidx.constraintlayout.widget.ConstraintLayout>
 Вывод: в ходе работы изучены основные способы оптимизации интерфейса Android. Уменьшение количества лишних фонов и избыточной вложенности контейнеров позволяет снизить нагрузку при отрисовке интерфейса.
 
 
-
 50 заданий
 1 блок
-<img width="298" height="563" alt="image" src="https://github.com/user-attachments/assets/99da372f-d3d2-4275-bde9-8408b58f1412" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/99da372f-d3d2-4275-bde9-8408b58f1412"  />
 <!-- Задание 1. Карточка маркетплейса -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -717,6 +751,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
     android:textColor="#172554"
     android:padding="8dp" />
 
+```
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
@@ -725,6 +760,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
     android:padding="12dp"
     android:background="#FFFFFF">
 
+```xml
     <FrameLayout
         android:id="@+id/productImageFrame"
         android:layout_width="0dp"
@@ -800,8 +836,10 @@ oidx.constraintlayout.widget.ConstraintLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
 
-<img width="403" height="599" alt="image" src="https://github.com/user-attachments/assets/c085833f-4adb-44c3-83cf-3cb48567ea1c" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/c085833f-4adb-44c3-83cf-3cb48567ea1c"  />
 <!-- Задание 2. Карточка ресторана доставки -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -820,7 +858,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
     android:gravity="center_vertical"
     android:background="#FFFFFF">
 
+```
     <!-- Логотип ресторана -->
+```xml
     <ImageView
         android:layout_width="76dp"
         android:layout_height="76dp"
@@ -829,7 +869,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
         android:scaleType="centerInside"
         android:contentDescription="Логотип ресторана" />
 
+```
     <!-- Информация о ресторане -->
+```xml
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -887,7 +929,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
         </LinearLayout>
     </LinearLayout>
 
+```
     <!-- Кнопка избранного -->
+```xml
     <TextView
         android:layout_width="36dp"
         android:layout_height="36dp"
@@ -899,7 +943,8 @@ oidx.constraintlayout.widget.ConstraintLayout>
 
 </LinearLayout>
 
-<img width="1336" height="652" alt="image" src="https://github.com/user-attachments/assets/27007129-7dd8-4696-9bdb-7b29fc32a262" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/27007129-7dd8-4696-9bdb-7b29fc32a262"  />
 
 задание 3 <LinearLayout
     android:layout_width="match_parent"
@@ -910,10 +955,11 @@ oidx.constraintlayout.widget.ConstraintLayout>
     android:gravity="center_vertical">
 
     
-    <img width="1917" height="706" alt="image" src="https://github.com/user-attachments/assets/7227a735-1f51-4221-aea0-9df7360fad2a" />
+    <img width="900" alt="image" src="https://github.com/user-attachments/assets/7227a735-1f51-4221-aea0-9df7360fad2a"  />
 
     
     <!-- Задание 4. Виртуальная банковская карта -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -923,6 +969,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
     android:textColor="#172554"
     android:padding="8dp" />
 
+```
 <androidx.constraintlayout.widget.ConstraintLayout
     android:layout_width="match_parent"
     android:layout_height="210dp"
@@ -930,6 +977,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
     android:padding="20dp"
     android:background="@drawable/sale_gradient">
 
+```xml
     <TextView
         android:id="@+id/bankName"
         android:layout_width="wrap_content"
@@ -987,10 +1035,12 @@ oidx.constraintlayout.widget.ConstraintLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
 
-<img width="1225" height="689" alt="image" src="https://github.com/user-attachments/assets/5a845cc3-5b94-4c25-9e87-5463b4dfa367" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/5a845cc3-5b94-4c25-9e87-5463b4dfa367"  />
 
 
 <!-- Задание 5. Карточка профиля пользователя -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -1022,6 +1072,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:scaleType="centerInside"
             android:contentDescription="Аватар пользователя" />
 
+```
         <View
             android:layout_width="16dp"
             android:layout_height="16dp"
@@ -1029,6 +1080,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:background="@drawable/online_circle" />
     </FrameLayout>
 
+```xml
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -1074,9 +1126,11 @@ oidx.constraintlayout.widget.ConstraintLayout>
 
 </LinearLayout>
 
-<img width="1231" height="685" alt="image" src="https://github.com/user-attachments/assets/910f4cfb-5979-4902-ab89-d5e2afb5805e" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/910f4cfb-5979-4902-ab89-d5e2afb5805e"  />
 
 <!-- Задание 6. Статистика пользователя -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -1118,11 +1172,13 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:textSize="12sp" />
     </LinearLayout>
 
+```
     <View
         android:layout_width="1dp"
         android:layout_height="42dp"
         android:background="#CBD5E1" />
 
+```xml
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -1146,11 +1202,13 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:textSize="12sp" />
     </LinearLayout>
 
+```
     <View
         android:layout_width="1dp"
         android:layout_height="42dp"
         android:background="#CBD5E1" />
 
+```xml
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -1176,9 +1234,11 @@ oidx.constraintlayout.widget.ConstraintLayout>
 
 </LinearLayout>
 
-<img width="1447" height="673" alt="image" src="https://github.com/user-attachments/assets/bf46a616-939a-49b5-b3e4-6e8b3b1dcebb" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/bf46a616-939a-49b5-b3e4-6e8b3b1dcebb"  />
 
 <!-- Задание 7. Карточка товара с индикатором -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -1253,6 +1313,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
         android:layout_marginTop="6dp"
         android:background="#E2E8F0">
 
+```
         <View
             android:layout_width="75%"
             android:layout_height="match_parent"
@@ -1261,9 +1322,10 @@ oidx.constraintlayout.widget.ConstraintLayout>
 
 </LinearLayout>
 
-<img width="1426" height="743" alt="image" src="https://github.com/user-attachments/assets/0931470e-e30e-4f17-8bbd-336d9e0b698b" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/0931470e-e30e-4f17-8bbd-336d9e0b698b"  />
 
 <!-- Задание 8. Экран настроек профиля -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -1281,7 +1343,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
     android:orientation="vertical"
     android:background="#FFFFFF">
 
+```
     <!-- Личная информация -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -1313,12 +1377,14 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:textSize="28sp" />
     </LinearLayout>
 
+```
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:background="#E2E8F0" />
 
     <!-- Уведомления -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -1350,12 +1416,14 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:textSize="28sp" />
     </LinearLayout>
 
+```
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:background="#E2E8F0" />
 
     <!-- Безопасность -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -1387,6 +1455,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:textSize="28sp" />
     </LinearLayout>
 
+```
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
@@ -1399,6 +1468,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
         android:gravity="center_vertical"
         android:orientation="horizontal">
 
+```xml
         <TextView
             android:layout_width="40dp"
             android:layout_height="wrap_content"
@@ -1425,9 +1495,11 @@ oidx.constraintlayout.widget.ConstraintLayout>
 
 </LinearLayout>
 
-<img width="1901" height="1019" alt="image" src="https://github.com/user-attachments/assets/79b450b7-e062-411b-8a28-9d9cf54fa3bc" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/79b450b7-e062-411b-8a28-9d9cf54fa3bc"  />
 
 <!-- Задание 9. Экран чата -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -1444,7 +1516,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
     android:orientation="vertical"
     android:background="#F8FAFC">
 
+```
     <!-- Верхняя панель чата -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="60dp"
@@ -1484,7 +1558,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
         </LinearLayout>
     </LinearLayout>
 
+```
     <!-- Область сообщений -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -1526,7 +1602,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:background="#E2E8F0" />
     </LinearLayout>
 
+```
     <!-- Поле ввода -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="56dp"
@@ -1558,9 +1636,11 @@ oidx.constraintlayout.widget.ConstraintLayout>
 
 </LinearLayout>
 
-<img width="1918" height="814" alt="image" src="https://github.com/user-attachments/assets/f26670a5-200b-4838-a0a9-3ea93a6ad4d8" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/f26670a5-200b-4838-a0a9-3ea93a6ad4d8"  />
 
 <!-- Задание 10. Экран оформления заказа -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -1586,7 +1666,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
         android:textSize="22sp"
         android:textStyle="bold" />
 
+```
     <!-- Первый товар -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -1634,7 +1716,9 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:textStyle="bold" />
     </LinearLayout>
 
+```
     <!-- Второй товар -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -1678,6 +1762,7 @@ oidx.constraintlayout.widget.ConstraintLayout>
             android:layout_height="wrap_content"
             android:text="790 ₽"
             android:textColor="#0F172A"
+```
             and
 roid:textSize="14sp"
             android:textStyle="bold" />
@@ -1691,6 +1776,7 @@ roid:textSize="14sp"
         android:background="#CBD5E1" />
 
     <!-- Стоимость товаров -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -1712,7 +1798,9 @@ roid:textSize="14sp"
             android:textSize="14sp" />
     </LinearLayout>
 
+```
     <!-- Доставка -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -1735,7 +1823,9 @@ roid:textSize="14sp"
             android:textSize="14sp" />
     </LinearLayout>
 
+```
     <!-- Итоговая сумма -->
+```xml
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -1761,7 +1851,9 @@ roid:textSize="14sp"
             android:textStyle="bold" />
     </LinearLayout>
 
+```
     <!-- Кнопка оформления -->
+```xml
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -1776,9 +1868,11 @@ roid:textSize="14sp"
 
 </LinearLayout>
 
-<img width="1918" height="803" alt="image" src="https://github.com/user-attachments/assets/b89f46dc-9887-437c-a9d8-aa1c08fdeb22" />
+```
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/b89f46dc-9887-437c-a9d8-aa1c08fdeb22"  />
 
 <!-- Задание 11. Каталог товаров -->
+```xml
 <TextView
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -1823,7 +1917,9 @@ roid:textSize="14sp"
         android:rowCount="2"
         android:useDefaultMargins="true">
 
+```
         <!-- Товар 1 -->
+```xml
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -1857,7 +1953,9 @@ roid:textSize="14sp"
                 android:textSize="14sp" />
         </LinearLayout>
 
+```
         <!-- Товар 2 -->
+```xml
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -1891,7 +1989,9 @@ roid:textSize="14sp"
                 android:textSize="14sp" />
         </LinearLayout>
 
+```
         <!-- Товар 3 -->
+```xml
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -1925,7 +2025,9 @@ roid:textSize="14sp"
                 android:textSize="14sp" />
         </LinearLayout>
 
+```
         <!-- Товар 4 -->
+```xml
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -1963,8 +2065,4 @@ roid:textSize="14sp"
 </LinearLayout>
 
 
-
-
-
-
-
+```
